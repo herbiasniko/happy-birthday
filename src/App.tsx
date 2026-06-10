@@ -6,13 +6,15 @@ import pic1 from "./assets/pic1.jpg";
 import pic2 from "./assets/pic2.jpg";
 import pic3 from "./assets/pic3.jpg";
 import pic4 from "./assets/pic4.jpg";
+import pic5 from "./assets/pic5.jpg";
+import flower from "./assets/flower.jpg";
 
 type Page = "home" | "letter" | "flower";
 
 function App() {
   const [page, setPage] = useState<Page>("home");
 
-  const photos = [pic1, pic2, pic3, pic4];
+  const photos = [pic1, pic2, pic3, pic4, pic5];
 
   return (
     <div className="app dark">
@@ -114,7 +116,7 @@ function App() {
 
           <div className="card flower-card">
             {/* 🌹 YOUR REAL FLOWER IMAGE */}
-            <img src={photos[0]} alt="flower gift" className="flower-image" />
+            <img src={flower} alt="flower gift" className="flower-image" />
 
             <h2>A Flower For You</h2>
 
@@ -122,7 +124,7 @@ function App() {
 
             <p>May your life grow softly, deeply, and beautifully.</p>
 
-            <p>Happy Birthday 🖤</p>
+            <p>Happy Birthday my love🖤</p>
           </div>
         </div>
       )}
